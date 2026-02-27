@@ -1,0 +1,60 @@
+.error-stage {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.error-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.error-content {
+  text-align: left;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.error-detail-section {
+  background: #fff2f0;
+  border: 1px solid #ffccc7;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.error-solution-section {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  border-radius: 4px;
+  padding: 16px;
+}
+
+.error-solution-section .ant-typography {
+  margin-bottom: 0;
+}
+
+/* 覆盖 Result 组件默认样式 */
+.error-stage .ant-result {
+  padding: 32px 24px;
+}
+
+.error-stage .ant-result-icon {
+  font-size: 72px;
+  margin-bottom: 24px;
+}
+
+.error-stage .ant-result-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 16px;
+}
+
+.error-stage .ant-result-subtitle {
+  color: inherit;
+}
+
+.error-stage .ant-result-extra {
+  margin-top: 32px;
+}

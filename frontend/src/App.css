@@ -1,0 +1,73 @@
+.app-layout {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.app-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 24px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.app-title {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.app-subtitle {
+  /*color: rgba(255, 255, 255, 0.95);*/
+  /* 改为深色文字，提高与浅色背景的对比度 */
+  color: #374151;
+  font-size: 18px;
+  font-weight: 500;
+  margin: -8px 0 0 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.app-content {
+  padding: 40px 20px;
+  min-height: calc(100vh - 120px);
+}
+
+.reset-button-container {
+  text-align: center;
+  margin-top: 32px;
+}
+
+.reset-button {
+  padding: 8px 24px;
+  background: white;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  color: #595959;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.reset-button:hover {
+  border-color: #1890ff;
+  color: #1890ff;
+}
+
+/* 全局样式优化 */
+:global(body) {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:global(#root) {
+  min-height: 100vh;
+}

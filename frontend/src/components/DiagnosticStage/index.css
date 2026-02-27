@@ -1,0 +1,101 @@
+.diagnostic-stage {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.diagnostic-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.diagnostic-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 8px;
+}
+
+.progress-info {
+  color: #1890ff;
+  font-size: 14px;
+}
+
+.diagnostic-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.radar-card,
+.interview-card {
+  height: 100%;
+}
+
+.dimension-list {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.dimension-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #fafafa;
+}
+
+.dimension-item:last-child {
+  border-bottom: none;
+}
+
+.dimension-label {
+  font-size: 14px;
+  color: #595959;
+}
+
+.score-summary {
+  margin-top: 24px;
+  padding: 16px;
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  border-radius: 4px;
+}
+
+.total-score {
+  font-size: 16px;
+  color: #262626;
+  margin-bottom: 8px;
+}
+
+.total-score strong {
+  font-size: 20px;
+  color: #52c41a;
+}
+
+.suggestion {
+  font-size: 14px;
+  color: #595959;
+  line-height: 1.6;
+}
+
+.empty-radar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  color: #8c8c8c;
+}
+
+.empty-radar p {
+  margin-top: 16px;
+}
+
+@media (max-width: 1024px) {
+  .diagnostic-content {
+    grid-template-columns: 1fr;
+  }
+}

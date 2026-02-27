@@ -1,0 +1,39 @@
+# 环境与密钥
+.env
+.env.local
+.env.*.local
+
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+dist-ssr/
+build/
+*.egg-info/
+
+# 日志
+logs/
+*.log
+
+# 上传文件
+uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

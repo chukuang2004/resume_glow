@@ -1,0 +1,276 @@
+.upload-stage {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.upload-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.upload-card,
+.jd-card {
+  height: 100%;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.upload-card:hover,
+.jd-card:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.privacy-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+}
+
+.privacy-hint {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #8c8c8c;
+  text-align: center;
+}
+
+.upload-card :global(.ant-upload-drag) {
+  background: #fafafa;
+  border: 2px dashed #d9d9d9;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.upload-card :global(.ant-upload-drag:hover) {
+  border-color: #1890ff;
+  background: #f0f7ff;
+}
+
+.upload-card :global(.ant-upload-drag-icon) {
+  font-size: 48px;
+  color: #1890ff;
+  margin-bottom: 16px;
+}
+
+.upload-card :global(.ant-upload-text) {
+  font-size: 16px;
+  font-weight: 500;
+  color: #262626;
+  margin-bottom: 8px;
+}
+
+.upload-card :global(.ant-upload-hint) {
+  color: #8c8c8c;
+  font-size: 14px;
+}
+
+.file-info {
+  margin-top: 16px;
+  padding: 12px;
+  background: #e6f7ff;
+  border-radius: 8px;
+  color: #1890ff;
+  font-size: 14px;
+}
+
+/* 简历预览卡片 */
+.resume-preview {
+  margin-top: 20px;
+  padding: 16px;
+  background: linear-gradient(135deg, #f0f7ff 0%, #e6f4ff 100%);
+  border-radius: 12px;
+  border: 1px solid #91d5ff;
+}
+
+.preview-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #1890ff;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.preview-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.preview-item {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+}
+
+.preview-label {
+  color: #595959;
+  margin-right: 8px;
+}
+
+.preview-value {
+  color: #262626;
+  font-weight: 500;
+}
+
+/* JD区域操作按钮 */
+.jd-actions {
+  margin-bottom: 12px;
+}
+
+/* 三步走示意图 */
+.process-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin: 40px 0 32px;
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  max-width: 200px;
+}
+
+.step-number {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.step-content {
+  text-align: center;
+}
+
+.step-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 4px;
+}
+
+.step-desc {
+  font-size: 13px;
+  color: #8c8c8c;
+}
+
+.step-arrow {
+  font-size: 24px;
+  color: #d9d9d9;
+  font-weight: 300;
+}
+
+/* 按钮区域 */
+.action-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.button-hint {
+  font-size: 13px;
+  color: #ff7875;
+  padding: 8px 16px;
+  background: #fff1f0;
+  border-radius: 4px;
+  border: 1px solid #ffccc7;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.start-button {
+  height: 56px;
+  padding: 0 64px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 28px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(24, 144, 255, 0.2);
+}
+
+.start-button.ready {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.start-button.ready:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.start-button.disabled {
+  background: #f5f5f5;
+  border-color: #d9d9d9;
+  color: #bfbfbf;
+  box-shadow: none;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.2);
+  }
+  50% {
+    box-shadow: 0 4px 24px rgba(102, 126, 234, 0.4);
+  }
+}
+
+@media (max-width: 768px) {
+  .upload-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .process-steps {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .step-arrow {
+    transform: rotate(90deg);
+  }
+  
+  .card-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
