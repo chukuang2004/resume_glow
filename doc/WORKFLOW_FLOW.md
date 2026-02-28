@@ -2,7 +2,7 @@
 
 ## 一、工作流图结构
 
-当前工作流采用 LangGraph 实现，节点连接关系如下：
+当前工作流采用 LangGraph 实现，**图内仅有 5 个节点**，节点连接关系如下：
 
 ```
 [诊断节点] (diagnostic)
@@ -10,15 +10,17 @@
 [用户画像节点] (profile)
     ↓
 [画像确认节点] (profile_confirmation)
-    ↓ (若未确认则工作流结束，等待 API)
-[路由节点] (router)  ← 条件边
     ↓
+    │  （由 router_node 条件边决定下一跳，无单独「路由节点」）
     ├─→ [采访节点] (interview) ─→ [END]
     │
     └─→ [润色节点] (polishing) ─→ [END]
 ```
 
-**说明**：`profile_confirmation` 通过 `add_conditional_edges` 连接到 `router_node`，由路由决定进入采访或润色。若用户画像未确认，工作流在 `profile_confirmation` 结束后暂停，等待 `POST /confirm-profile` 继续。
+**说明**：
+- 图内不存在名为 "router" 的节点；从 `profile_confirmation` 出来通过 `add_conditional_edges(..., router_node, ...)` 直接进入 `interview` 或 `polishing`。
+- 若用户画像未确认，工作流在 `profile_confirmation` 结束后结束，等待 `POST /confirm-profile` 后由 API 手动执行 `router_node` 及后续节点。
+- 采访节点结束后 `interview → END`，图内无「采访 → 诊断」的边；用户提交回答后由 `POST /answer` **重新从头触发工作流**（入口为 diagnostic），因此会回到诊断节点重新评估。
 
 ## 二、详细执行流程
 
